@@ -67,7 +67,7 @@ int main(){
                 S.display();
                 break;
         }
-        cout<<"You want to contine ?"<<endl;
+        cout<<"You want to continue ?"<<endl;
         cout<<"Press Y or y "<<endl;
         cin>>c;
     }
